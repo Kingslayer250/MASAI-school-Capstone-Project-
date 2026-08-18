@@ -1,0 +1,27 @@
+# Flipkart Order Intelligence & Support System - Dependencies
+# Core ML
+scikit-learn>=1.3
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+
+# Deep Learning (Part 2)
+torch>=2.0
+torchvision>=0.15
+
+# LangGraph Agent (Part 3)
+langgraph>=0.2.0
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
+faiss-cpu>=1.7
+sentence-transformers>=2.2
+
+# Web App (app.py)
+streamlit>=1.35
+plotly>=5.20
+
+# Utilities
+Pillow>=10.0
+tqdm>=4.65
